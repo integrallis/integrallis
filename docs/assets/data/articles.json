@@ -1,5 +1,13 @@
 [
   {
+    "title": "Controlling the power of the LLM with LangGraph and LangGOAP",
+    "url": "https://medium.com/@bsbodden_68805/controlling-the-power-of-the-llm-with-langgraph-and-langgoap-d6bba61eb0e4",
+    "published": "2026-11-24",
+    "dateLabel": "Nov 24, 2026",
+    "category": "Ai",
+    "excerpt": "This article follows a food delivery backend through four approaches to handling failures: fixed reactions, an LLM choosing the next action, a LangGraph workflow, and finally a planner built with LangGOAP, a…"
+  },
+  {
     "title": "Using Jev-Style Models from ModelJars",
     "url": "https://medium.com/@bsbodden_68805/using-jev-style-models-from-modeljars-784e94b42a34",
     "published": "2026-10-30",
