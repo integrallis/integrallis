@@ -28,16 +28,17 @@ jobs:
             exit 0
           fi
 
-          BRANCH="content/medium-sync-$(date -u +%Y%m%d)"
+          # One long-lived branch, so an unmerged sync is updated instead of duplicated weekly.
+          BRANCH="content/medium-sync"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
           git add docs/assets/data/articles.json docs/writing.html
           git commit -m "content: sync Medium articles"
-          git push --force-with-lease origin "$BRANCH"
+          git push --force origin "$BRANCH"  # only this job writes to the branch
 
           # main requires a reviewed pull request, so the sync proposes rather than pushes
-          if gh pr view "$BRANCH" >/dev/null 2>&1; then
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
             echo "Pull request already open for $BRANCH."
           else
             gh pr create \

@@ -30,7 +30,7 @@ ORGANIZATION = {
     "@id": ORG_ID,
     "name": "Integrallis",
     "legalName": "Integrallis Software, LLC",
-    "description": "Integrallis is an independent AI research and development company in Scottsdale, Arizona, building infrastructure that runs retrieval, inference and memory inside your own process, on hardware you control.",
+    "description": "Integrallis is an independent AI research and development lab in Scottsdale, Arizona, building open-source agent tools for Java and Python, and DartVault, a self-hosted vector database.",
     "url": f"{SITE}/",
     "logo": {
         "@type": "ImageObject",
@@ -49,6 +49,7 @@ ORGANIZATION = {
     "sameAs": [
         "https://github.com/integrallis",
         "https://medium.com/@bsbodden_68805",
+        "https://www.youtube.com/@integrallis-ai",
     ],
 }
 
@@ -65,8 +66,10 @@ PAGES = {
     "index": ("WebPage", None),
     "research": ("CollectionPage", "Research"),
     "java-ai": ("WebPage", "Java AI"),
+    "agents": ("WebPage", "Agents"),
+    "dartvault": ("WebPage", "DartVault"),
     "products": ("CollectionPage", "Products"),
-    "writing": ("Blog", "Writing"),
+    "writing": ("Blog", "Learn"),
     "open-source": ("CollectionPage", "Open source"),
 }
 
@@ -87,13 +90,33 @@ FAQ = {
          "ModelJARs publishes them as Maven artifacts. You add a coordinate and the weights resolve "
          "through the same dependency mechanism that brings in any other JAR."),
         ("When is a local model the wrong choice?",
-         "When the measurements say so. Model qualification exists to answer that per task rather than "
-         "per reputation, and we publish the cases where a frontier model wins."),
+         "When testing shows that a frontier model does better on your task. We publish those cases too."),
+    ],
+    "agents": [
+        ("Does LangGOAP replace LangGraph?",
+         "No. It compiles to an ordinary LangGraph graph, so checkpoints, streaming, interrupts and "
+         "LangSmith tracing keep working."),
+        ("Do I need a model to use the planner?",
+         "No. The planner is a classical search. You need a model only if you want goals written in plain "
+         "language, or if your own tools call one."),
+        ("What does it cost?",
+         "LangGOAP, LLMTivo and MFCQI are free under the MIT license. Engagements are paid and fixed in scope."),
+    ],
+    "dartvault": [
+        ("Can I use DartVault today?",
+         "It is open to design partners, not generally available. Vectors, the engine "
+         "underneath it, is available now."),
+        ("Is DartVault open source?",
+         "No. DartVault is commercial software. The Vectors libraries it is built on are Apache 2.0. "
+         "The Vectors server and cluster modules use FSL-1.1, which converts to Apache 2.0."),
+        ("Which object stores does it support?",
+         "AWS S3, Cloudflare R2, Azure Blob Storage, SeaweedFS and RustFS have passed our qualification "
+         "tests. DartVault can also use its own replicated store."),
     ],
     "products": [
         ("What can I use right now?",
-         "RankCLI and AniMERM.ai are live. Moobi is launching shortly at moobi.dev. PodMrk.ai is live "
-         "but still a stub. OS/A and tbltalk.ai are exploratory and not yet available."),
+         "RankCLI and AniMERM.ai are live. DartVault is open to design partners. Moobi is in development. "
+         "PodMrk.ai is live but still a stub. OS/A and tbltalk.ai are exploratory and not yet available."),
         ("How do the products relate to the research?",
          "Each one started as a research result that needed somewhere to run. The research program and "
          "the open-source libraries are the same work at an earlier stage."),
@@ -123,7 +146,7 @@ def faq_markup(slug: str) -> str:
         f'        {FAQ_MARKER}<div class="site-shell">\n'
         f'            <div class="section-grid">\n'
         f'                <p class="section-label"><span>FAQ</span>Questions</p>\n'
-        f'                <div><h2 class="content-heading">Asked and answered.</h2></div>\n'
+        f'                <div><h2 class="content-heading">Frequently asked questions</h2></div>\n'
         f'            </div>\n'
         f'            <div class="faq-list">\n{rows}\n            </div>\n'
         f'        </div></section>\n'

@@ -1,22 +1,26 @@
-# LLM Context File for Integrallis
+# Integrallis
 
-## Site Name
-Integrallis
+> Integrallis is an independent AI research and development lab, founded in 2002. It builds open-source agent tools for Java and Python, and DartVault, a self-hosted vector database.
 
-## Description
-Integrallis is an independent research and development lab focused on AI infrastructure that runs on hardware you control. We publish research and develop products that demonstrate when local execution of AI is sufficient. Our work emphasizes ownership, evidence-based development, and clearly defined boundaries for AI execution.
+## Java
+- [Java AI](https://integrallis.com/java-ai.html): the in-process stack for the JVM
+- [Vectors](https://github.com/integrallis/vectors): vector search for Java 25, Apache 2.0 (server and cluster modules FSL-1.1)
+- [Models](https://github.com/integrallis/models): in-process small language model inference, Apache 2.0
+- [ModelJars](https://modeljars.org): model weights as Maven dependencies
+- [Memory](https://github.com/integrallis/memory): long-term memory for JVM agents, Apache 2.0, pre-1.0
 
-## Key Pages
-*   **Homepage:** [https://integrallis.com/](https://integrallis.com/)
-*   **Research:** [https://integrallis.com/research.html](https://integrallis.com/research.html)
-*   **Java AI / Open Foundations:** [https://integrallis.com/java-ai.html](https://integrallis.com/java-ai.html)
-*   **Products:** [https://integrallis.com/products.html](https://integrallis.com/products.html)
-*   **Writing:** [https://integrallis.com/writing.html](https://integrallis.com/writing.html)
+## Agents
+- [Agents](https://integrallis.com/agents.html): Python tools for LangGraph
+- [LangGOAP](https://langgoap.dev): goal-oriented action planning for LangGraph, MIT
+- [LLMTivo](https://github.com/integrallis/LLMTivo): record and replay model calls in tests, MIT
+- [MFCQI](https://github.com/integrallis/mfcqi-python): code-quality score, MIT
 
-## Brand Topics
-*   **Ownership:** AI infrastructure running on user-controlled hardware.
-*   **Evidence:** Measurable capability, scored code, deterministic builds.
-*   **Boundary:** Defining limits of local AI execution.
-*   **Independent R&D:** Long-standing focus since 2002.
-*   **Products:** Moobi (test-first app builder for KMP).
-*   **Open Source:** Apache 2.0 licensed projects on GitHub.
+## Commercial
+- [DartVault](https://integrallis.com/dartvault.html): self-hosted vector database, open to design partners
+- [Products](https://integrallis.com/products.html): all products and experiments
+
+## Research and learning
+- [Research](https://integrallis.com/research.html): papers and research programs
+- [Learn](https://integrallis.com/writing.html): videos and articles
+- [YouTube](https://www.youtube.com/@integrallis-ai)
+- Contact: info@integrallis.com

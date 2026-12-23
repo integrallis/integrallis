@@ -57,6 +57,8 @@ def category_for(categories: list[str]) -> str:
     normalized = {category.lower() for category in categories}
     if normalized & {"java", "spring-ai", "spring-boot", "object-storage"}:
         return "Java AI"
+    if normalized & {"langgraph", "langgoap", "ai-agent"}:
+        return "Agents"
     if normalized & {"agentic-code-generation", "code-quality-tools", "agentic-coding"}:
         return "Agentic coding"
     return categories[0].replace("-", " ").title() if categories else "Field notes"
