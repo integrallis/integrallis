@@ -9,7 +9,8 @@ from `docs/` at [integrallis.com](https://integrallis.com).
 docs/            the site, served as-is (no build step)
   assets/        css, js, self-hosted fonts, images
   */index.html   redirect stubs preserving URLs from the previous site
-scripts/         Medium feed sync, analytics enable/disable
+brand/           YouTube artwork and channel copy, not published on the site
+scripts/         Medium feed sync, page schema, CSS build, site checks
 .github/         SEO audit workflow
 ```
 

@@ -27,7 +27,7 @@ ALLOWED_HOSTS = {
     "integrallis.com", "schema.org", "www.sitemaps.org",
     "github.com", "medium.com", "arxiv.org", "modeljars.org",
     "rankcli.dev", "animerm.ai", "podmrk.ai", "tbltalk.ai", "moobi.dev",
-    "integrallis.github.io",
+    "integrallis.github.io", "langgoap.dev", "youtube.com",
 }
 
 problems: list[str] = []

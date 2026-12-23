@@ -1,0 +1,18 @@
+Research-driven agentic AI, for Java and Python developers.
+
+Integrallis is an independent AI research and development lab. We make short, practical videos about AI, agents, and running both inside your own software, with a special focus on Java and the JVM.
+
+What you'll find here:
+• Explainers (2-5 min): one AI or Java AI idea, made clear
+• Shorts (under a minute): one concept, one takeaway
+• Tutorials (5-10 min): working code with our open source and the projects it builds on
+• Product videos: how our commercial tools extend the open source
+
+Topics: in-JVM inference, vector search, RAG, agentic memory, small language models, AI agents, planning, LangGraph, Spring AI and LangChain4j.
+
+Our open source includes Vectors, Models, ModelJars and Memory for Java, and LangGOAP for Python.
+
+We show the code, share the measurements, and say where an approach stops working.
+
+https://integrallis.com
+https://github.com/integrallis

@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F5F5F3">
+    <meta name="description" content="Open-source Python tools for reliable LangGraph agents: LangGOAP for goal-oriented planning, LLMTivo for replayable tests, and MFCQI for code quality.">
+    <link rel="canonical" href="https://integrallis.com/agents.html">
+    <meta property="og:site_name" content="Integrallis">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://integrallis.com/agents.html">
+    <meta property="og:title" content="Agents that plan first">
+    <meta property="og:description" content="LangGOAP, LLMTivo and MFCQI: open-source tools for reliable LangGraph agents.">
+    <meta property="og:image" content="https://integrallis.com/assets/images/og-integrallis.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Agents that plan first">
+    <meta name="twitter:description" content="LangGOAP, LLMTivo and MFCQI: open-source tools for reliable LangGraph agents.">
+    <meta name="twitter:image" content="https://integrallis.com/assets/images/og-integrallis.jpg">
+    <!-- gsc:start -->
+    <meta name="google-site-verification" content="PY7mJ3v08Vy4ePp9umYSkI69zbLLnTM1_BJsvxKDbd4">
+    <!-- gsc:end -->
+    <title>Integrallis Agents: planning and testing for LangGraph</title>
+    <link rel="preload" href="assets/fonts/ArchivoVF-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/MonaSansVF.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/MonaspaceKryptonVF.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/styles.min.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <script type="application/ld+json" data-page-schema>
+    {
+      "@type": "Organization",
+      "@id": "https://integrallis.com/#organization",
+      "name": "Integrallis",
+      "legalName": "Integrallis Software, LLC",
+      "description": "Integrallis is an independent AI research and development lab in Scottsdale, Arizona, building open-source agent tools for Java and Python, and DartVault, a self-hosted vector database.",
+      "url": "https://integrallis.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://integrallis.com/assets/images/logo-full-dark.png"
+      },
+      "image": "https://integrallis.com/assets/images/og-integrallis.jpg",
+      "email": "info@integrallis.com",
+      "telephone": "+1-480-463-4962",
+      "foundingDate": "2002",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Scottsdale",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://github.com/integrallis",
+        "https://medium.com/@bsbodden_68805",
+        "https://www.youtube.com/@integrallis-ai"
+      ],
+      "@context": "https://schema.org",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://integrallis.com/agents.html#webpage"
+      }
+    }
+    </script>
+    <script type="application/ld+json" data-page-schema>
+    {
+      "@type": "WebSite",
+      "@id": "https://integrallis.com/#website",
+      "name": "Integrallis",
+      "url": "https://integrallis.com/",
+      "publisher": {
+        "@id": "https://integrallis.com/#organization"
+      },
+      "@context": "https://schema.org"
+    }
+    </script>
+    <script type="application/ld+json" data-page-schema>
+    {
+      "@type": "WebPage",
+      "@id": "https://integrallis.com/agents.html#webpage",
+      "url": "https://integrallis.com/agents.html",
+      "name": "Integrallis Agents: planning and testing for LangGraph",
+      "description": "Open-source Python tools for reliable LangGraph agents: LangGOAP for goal-oriented planning, LLMTivo for replayable tests, and MFCQI for code quality.",
+      "isPartOf": {
+        "@id": "https://integrallis.com/#website"
+      },
+      "publisher": {
+        "@id": "https://integrallis.com/#organization"
+      },
+      "about": {
+        "@id": "https://integrallis.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://integrallis.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Agents",
+            "item": "https://integrallis.com/agents.html"
+          }
+        ]
+      },
+      "@context": "https://schema.org",
+      "mainEntity": {
+        "@id": "https://integrallis.com/#organization"
+      }
+    }
+    </script>
+    <script type="application/ld+json" data-page-schema>
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does LangGOAP replace LangGraph?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It compiles to an ordinary LangGraph graph, so checkpoints, streaming, interrupts and LangSmith tracing keep working."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a model to use the planner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The planner is a classical search. You need a model only if you want goals written in plain language, or if your own tools call one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LangGOAP, LLMTivo and MFCQI are free under the MIT license. Engagements are paid and fixed in scope."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-shell header-inner">
+            <a class="brand" href="index.html" aria-label="Integrallis home"><img src="assets/images/logo-full-dark-151.webp" srcset="assets/images/logo-full-dark-151.webp 1x, assets/images/logo-full-dark-302.webp 2x" alt="Integrallis" width="151" height="27"></a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button><span></span><span></span><span class="sr-only">Open navigation</span></button>
+            <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-menu>
+                <a href="java-ai.html">Java AI</a>
+                <a href="agents.html" aria-current="page">Agents</a>
+                <a href="dartvault.html">DartVault</a>
+                <a href="research.html">Research</a>
+                <a href="writing.html">Learn</a>
+                <a href="open-source.html">Open source</a>
+                <a class="nav-action" href="mailto:info@integrallis.com">Contact <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero"><div class="site-shell page-hero-grid">
+            <div><p class="eyebrow">Python · LangGraph</p><h1>Agents that <mark>plan first.</mark></h1></div>
+            <div><p class="page-hero-summary">Open-source tools for planning, testing and evaluating agents built with LangGraph.</p><div class="page-index"><a href="#langgoap">01 LangGOAP</a><a href="#tools">02 Tools</a><a href="#work-with-us">03 Work with us</a></div></div>
+        </div></section>
+
+        <section class="page-section" id="langgoap"><div class="site-shell section-grid">
+            <div class="section-label"><span>01</span>LangGOAP</div>
+            <div><h2 class="content-heading">Goal-oriented planning for LangGraph</h2><p class="lead">Most agents ask a model what to do after every step. LangGOAP uses a classical A* planner instead, and calls the model only where you want one. The result is an ordinary LangGraph graph.</p>
+                <div class="capability-grid"><article><span>01</span><h3>Same input, same plan</h3><p>The search is deterministic, so a run can be tested and explained.</p></article><article><span>02</span><h3>Recovers from failure</h3><p>When a tool fails, the planner finds another route. You don't write routing code.</p></article><article><span>03</span><h3>Works with LangGraph</h3><p>Checkpoints, streaming, interrupts and LangSmith tracing keep working.</p></article></div>
+            </div>
+        </div></section>
+
+        <section class="code-section"><div class="site-shell">
+            <p class="eyebrow inverse-eyebrow">Quickstart</p>
+            <h2>A complete example, no API key needed.</h2>
+            <p class="section-note">The tools are listed in the wrong order on purpose. The planner works out that research has to come first.</p>
+            <div class="code-grid single"><article class="code-card"><div class="code-card-head"><span>Python</span><span>pip install langgoap</span></div><pre tabindex="0" aria-label="Python example"><code>from langchain_core.tools import tool
+from langgoap import ActionOverrides, GoalSpec, GoapResult, create_goap_agent
+
+@tool
+def research(topic: str) -&gt; str:
+    """Write a short brief."""
+    return f"Brief on {topic}"
+
+@tool
+def publish(brief: str) -&gt; str:
+    """Publish the brief."""
+    return f"Published: {brief}"
+
+agent = create_goap_agent(
+    tools=[publish, research],
+    goal=GoalSpec(conditions={"published": True}),
+    actions={
+        "research": ActionOverrides(
+            effects={"has_brief": True}, result_key="brief"),
+        "publish": ActionOverrides(
+            preconditions={"has_brief": True},
+            effects={"published": True}),
+    },
+)
+
+run = GoapResult(agent.invoke(
+    {"world_state": {"topic": "GOAP"}, "goal": agent.goap_goal}))
+print(run.status, [step.action_name for step in run.history])
+# goal_achieved ['research', 'publish']</code></pre><div class="code-card-foot"><a class="plain-link" href="https://langgoap.dev" target="_blank" rel="noopener">Documentation ↗</a><a class="plain-link" href="https://github.com/LangGOAP/LangGOAP" target="_blank" rel="noopener">GitHub ↗</a><a class="plain-link" href="https://www.youtube.com/watch?v=w8NWf2_0jys" target="_blank" rel="noopener">Watch GOAP in 4 minutes ↗</a></div></article></div>
+        </div></section>
+
+        <section class="evidence"><div class="site-shell">
+            <p class="eyebrow">Measured</p>
+            <h2>LangGOAP compared with a ReAct agent</h2>
+            <div class="evidence-grid">
+                    <article class="evidence-card">
+                        <h3>LangGOAP: model cost for the same five support requests</h3>
+                        <div class="bar-row"><span>ReAct agent</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><b>$0.41</b></div><div class="bar-row"><span>LangGOAP</span><span class="bar-track"><span class="bar-fill ours" style="width:24.4%"></span></span><b>$0.10</b></div>
+                        <p>Both got 5 of 5 right. ReAct made 29 model calls and LangGOAP made 5. It is a small test: five τ²-bench-policy retail requests on Claude Opus 5.5, replayed from recorded calls.</p>
+                        <a class="plain-link" href="https://langgoap.dev/main/examples/tutorials/learned_agent_vs_react.html" target="_blank" rel="noopener">See the notebook ↗</a>
+                    </article>
+                    <article class="evidence-card"><h3>When not to use it</h3><p>LangGOAP needs to know what each tool requires and what it produces. If you can't say that, as in open-ended chat or exploration, a ReAct agent is the better choice.</p><a class="plain-link" href="https://langgoap.dev" target="_blank" rel="noopener">Read more at langgoap.dev ↗</a></article>
+            </div>
+        </div></section>
+
+        <section class="page-section" id="tools"><div class="site-shell section-grid">
+            <div class="section-label"><span>02</span>Tools</div>
+            <div><h2 class="content-heading">Testing and code quality</h2><p class="lead">Two smaller projects we use alongside LangGOAP. Each works on its own.</p>
+                <div class="oss-grid"><article class="oss-card"><div class="oss-card-head"><span class="oss-logo oss-logo-mono" aria-hidden="true">Lt</span><div class="oss-meta"><span>Python</span><span>MIT</span></div></div><h3>LLMTivo</h3><p>Record real model calls once, commit them, and replay them offline in your tests. Works with LangChain, LiteLLM and provider SDKs.</p><div class="oss-links"><a class="plain-link" href="https://github.com/integrallis/LLMTivo" target="_blank" rel="noopener">View project ↗</a></div></article><article class="oss-card"><div class="oss-card-head"><span class="oss-logo oss-logo-mono" aria-hidden="true">Mf</span><div class="oss-meta"><span>Python · Java · Kotlin</span><span>MIT</span></div></div><h3>MFCQI</h3><p>One code-quality score, cheap enough to run on every change an agent makes.</p><div class="oss-links"><a class="plain-link" href="https://github.com/integrallis/mfcqi-python" target="_blank" rel="noopener">Python ↗</a><a class="plain-link" href="https://github.com/integrallis/mfcqi-java" target="_blank" rel="noopener">Java / Kotlin ↗</a></div></article></div>
+            </div>
+        </div></section>
+
+        <section class="page-section dark-section" id="work-with-us"><div class="site-shell section-grid">
+            <div class="section-label"><span>03</span>Work with us</div>
+            <div><h2 class="content-heading">Agent reliability engagements</h2><p class="lead">We work with a small number of teams each year on an agent they already run or plan to release. Each engagement has a fixed scope.</p>
+                <div class="research-loop"><div><span>01</span><strong>Record</strong><small>Capture real runs and agree on what counts as correct.</small></div><div><span>02</span><strong>Measure</strong><small>Failures, cost and variation between runs.</small></div><div><span>03</span><strong>Improve</strong><small>Add planning, checks and tests where they are needed.</small></div><div><span>04</span><strong>Hand over</strong><small>Your team keeps the code, the tests and the results.</small></div></div>
+            </div>
+        </div></section>
+
+        <section class="faq" data-faq><div class="site-shell">
+            <div class="section-grid">
+                <p class="section-label"><span>FAQ</span>Questions</p>
+                <div><h2 class="content-heading">Frequently asked questions</h2></div>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>Does LangGOAP replace LangGraph?</h3>
+                    <p>No. It compiles to an ordinary LangGraph graph, so checkpoints, streaming, interrupts and LangSmith tracing keep working.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do I need a model to use the planner?</h3>
+                    <p>No. The planner is a classical search. You need a model only if you want goals written in plain language, or if your own tools call one.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What does it cost?</h3>
+                    <p>LangGOAP, LLMTivo and MFCQI are free under the MIT license. Engagements are paid and fixed in scope.</p>
+                </div>
+            </div>
+        </div></section>
+        <section class="contact-strip"><div class="site-shell contact-strip-grid"><div><p class="eyebrow">Agent reliability</p><h2>Contact us about an agent</h2><p>Please include what the agent does and what you would like to improve.</p></div><a class="button" href="mailto:info@integrallis.com?subject=Agent%20reliability%20engagement">Email us <span aria-hidden="true">↗</span></a></div></section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-shell footer-grid">
+            <a class="footer-mark" href="index.html"><img src="assets/images/emblem-dark-47.webp" srcset="assets/images/emblem-dark-47.webp 1x, assets/images/emblem-dark-94.webp 2x" alt="Integrallis home" width="47" height="45"></a>
+            <p>Integrallis Software, LLC<br>Scottsdale, Arizona</p>
+            <div class="footer-links"><a href="products.html">Products</a><a href="https://www.youtube.com/@integrallis-ai" target="_blank" rel="noopener">YouTube ↗</a><a href="https://github.com/integrallis" target="_blank" rel="noopener">GitHub ↗</a><a href="https://medium.com/@bsbodden_68805" target="_blank" rel="noopener">Medium ↗</a><a href="mailto:info@integrallis.com">Email ↗</a></div>
+            <p class="copyright">© <span data-year>2026</span> Integrallis</p>
+        </div>
+    </footer>
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>

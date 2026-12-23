@@ -10,13 +10,13 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://integrallis.com/research.html">
     <meta property="og:title" content="Research — Integrallis">
-    <meta property="og:description" content="Six studies across four programs: agentic software engineering, agentic memory, and the data structures underneath both.">
+    <meta property="og:description" content="Five studies across four programs: agentic software engineering, agentic memory, and the data structures underneath both.">
     <meta property="og:image" content="https://integrallis.com/assets/images/og-integrallis.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Research — Integrallis">
-    <meta name="twitter:description" content="Six studies across four programs: agentic software engineering, agentic memory, and the data structures underneath both.">
+    <meta name="twitter:description" content="Five studies across four programs: agentic software engineering, agentic memory, and the data structures underneath both.">
     <meta name="twitter:image" content="https://integrallis.com/assets/images/og-integrallis.jpg">
     <!-- gsc:start -->
     <meta name="google-site-verification" content="PY7mJ3v08Vy4ePp9umYSkI69zbLLnTM1_BJsvxKDbd4">
@@ -36,7 +36,7 @@
       "@id": "https://integrallis.com/#organization",
       "name": "Integrallis",
       "legalName": "Integrallis Software, LLC",
-      "description": "Integrallis is an independent AI research and development company in Scottsdale, Arizona, building infrastructure that runs retrieval, inference and memory inside your own process, on hardware you control.",
+      "description": "Integrallis is an independent AI research and development lab in Scottsdale, Arizona, building open-source agent tools for Java and Python, and DartVault, a self-hosted vector database.",
       "url": "https://integrallis.com/",
       "logo": {
         "@type": "ImageObject",
@@ -54,7 +54,8 @@
       },
       "sameAs": [
         "https://github.com/integrallis",
-        "https://medium.com/@bsbodden_68805"
+        "https://medium.com/@bsbodden_68805",
+        "https://www.youtube.com/@integrallis-ai"
       ],
       "@context": "https://schema.org",
       "mainEntityOfPage": {
@@ -147,10 +148,12 @@
             <a class="brand" href="index.html" aria-label="Integrallis home"><img src="assets/images/logo-full-dark-151.webp" srcset="assets/images/logo-full-dark-151.webp 1x, assets/images/logo-full-dark-302.webp 2x" alt="Integrallis" width="151" height="27"></a>
             <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button><span></span><span></span><span class="sr-only">Open navigation</span></button>
             <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-menu>
-                <a href="research.html" aria-current="page">Research</a>
                 <a href="java-ai.html">Java AI</a>
-                <a href="products.html">Products</a>
-                <a href="writing.html">Writing</a><a href="open-source.html">Open source</a>
+                <a href="agents.html">Agents</a>
+                <a href="dartvault.html">DartVault</a>
+                <a href="research.html" aria-current="page">Research</a>
+                <a href="writing.html">Learn</a>
+                <a href="open-source.html">Open source</a>
                 <a class="nav-action" href="mailto:info@integrallis.com">Contact <span aria-hidden="true">↗</span></a>
             </nav>
         </div>
@@ -181,7 +184,7 @@
                 <div class="section-grid">
                     <p class="section-label"><span>01</span>The arc</p>
                     <div>
-                        <h2 class="content-heading" id="map-title">One question, asked four times.</h2>
+                        <h2 class="content-heading" id="map-title">How the software-engineering studies connect</h2>
                         <p class="lead">The software-engineering work is not a set of unrelated studies. Each one answers the objection raised by the one before it, and the map below is the route we actually took.</p>
                     </div>
                 </div>
@@ -267,7 +270,7 @@
                     </div>
                             <div class="prior-work">
                     <h3>Prior work the filter line builds on</h3>
-                    <p>The pleated-construction study is measured against these in fastfilter_cpp, the comparative harness their authors use. Listing them is not decoration: they are the baselines, and a result that beats them has to beat them in their own benchmark.</p>
+                    <p>The pleated-construction study is measured against these in fastfilter_cpp, the comparative harness their authors use. They are the baselines.</p>
                     <ul>
                         <li><a href="https://arxiv.org/abs/1912.08258" target="_blank" rel="noopener">Xor Filters: Faster and Smaller Than Bloom and Cuckoo Filters</a><span>Graf, Lemire · arXiv:1912.08258 · 2019</span></li>
                         <li><a href="https://arxiv.org/abs/2201.01174" target="_blank" rel="noopener">Binary Fuse Filters: Fast and Smaller Than Xor Filters</a><span>Graf, Lemire · arXiv:2201.01174 · 2022</span></li>
@@ -283,7 +286,7 @@
                 <div class="section-grid">
                     <p class="section-label"><span>03</span>Research programs</p>
                     <div>
-                        <h2 class="content-heading" id="programs-title">What each program is trying to settle.</h2>
+                        <h2 class="content-heading" id="programs-title">The four programs</h2>
                         <p class="lead">The aim is not to make autonomous systems appear more capable. It is to identify what they actually need, measure what they actually do, and build boundaries that let people trust the useful parts.</p>
                     </div>
                 </div>
@@ -315,7 +318,7 @@
                         <p class="program-code">R—04</p>
                         <h3>Human–agent interfaces</h3>
                         <div>
-                            <p>Agents got fast before their interfaces got honest. We are exploring what an operating system for agents looks like when the canvas morphs to the task rather than the app — naked objects for the agentic era — and what a harness has to do to bring sanity back to fast development: slow the machine down, speed the human up, and stop at the right moment to show the progression rather than asking for trust. A parallel experiment builds learning paths from what a person saves, rendered as a subway map whose stations become scheduled audio.</p>
+                            <p>We are exploring what an operating system for agents looks like when the canvas morphs to the task rather than the app — naked objects for the agentic era — and what a harness has to do to bring sanity back to fast development: slow the machine down, speed the human up, and stop at the right moment to show the progression rather than asking for trust. A parallel experiment builds learning paths from what a person saves, rendered as a subway map whose stations become scheduled audio.</p>
                             <p class="program-links"><a href="products.html">OS/A and PodMrk</a></p>
                         </div>
                     </article>
@@ -328,7 +331,7 @@
                 <div class="section-grid">
                     <p class="section-label"><span>04</span>Method</p>
                     <div>
-                        <h2 class="content-heading" id="loop-title">Research should end in working software.</h2>
+                        <h2 class="content-heading" id="loop-title">How we work</h2>
                         <p class="lead">Findings move through a deliberate loop. Experiments clarify the constraint, open tools make the mechanism inspectable, and products make the validated workflow accessible. Anything that does not survive the measurement stays in the lab.</p>
                     </div>
                 </div>
@@ -356,7 +359,7 @@
         <section class="faq" data-faq><div class="site-shell">
             <div class="section-grid">
                 <p class="section-label"><span>FAQ</span>Questions</p>
-                <div><h2 class="content-heading">Asked and answered.</h2></div>
+                <div><h2 class="content-heading">Frequently asked questions</h2></div>
             </div>
             <div class="faq-list">
                 <div class="faq-item">
@@ -373,7 +376,7 @@
             <div class="site-shell contact-strip-grid">
                 <div>
                     <p class="eyebrow">Open channel</p>
-                    <h2>Have a hard problem worth proving?</h2>
+                    <h2>Contact us about research</h2>
                 </div>
                 <a class="button" href="mailto:info@integrallis.com">info@integrallis.com <span aria-hidden="true">↗</span></a>
             </div>
@@ -384,7 +387,7 @@
         <div class="site-shell footer-grid">
             <a class="footer-mark" href="index.html"><img src="assets/images/emblem-dark-47.webp" srcset="assets/images/emblem-dark-47.webp 1x, assets/images/emblem-dark-94.webp 2x" alt="Integrallis home" width="47" height="45"></a>
             <p>Integrallis Software, LLC<br>Scottsdale, Arizona</p>
-            <div class="footer-links"><a href="https://github.com/integrallis" target="_blank" rel="noopener">GitHub ↗</a><a href="https://medium.com/@bsbodden_68805" target="_blank" rel="noopener">Medium ↗</a><a href="mailto:info@integrallis.com">Email ↗</a></div>
+            <div class="footer-links"><a href="products.html">Products</a><a href="https://www.youtube.com/@integrallis-ai" target="_blank" rel="noopener">YouTube ↗</a><a href="https://github.com/integrallis" target="_blank" rel="noopener">GitHub ↗</a><a href="https://medium.com/@bsbodden_68805" target="_blank" rel="noopener">Medium ↗</a><a href="mailto:info@integrallis.com">Email ↗</a></div>
             <p class="copyright">© <span data-year>2026</span> Integrallis</p>
         </div>
     </footer>

@@ -36,7 +36,7 @@
       "@id": "https://integrallis.com/#organization",
       "name": "Integrallis",
       "legalName": "Integrallis Software, LLC",
-      "description": "Integrallis is an independent AI research and development company in Scottsdale, Arizona, building infrastructure that runs retrieval, inference and memory inside your own process, on hardware you control.",
+      "description": "Integrallis is an independent AI research and development lab in Scottsdale, Arizona, building open-source agent tools for Java and Python, and DartVault, a self-hosted vector database.",
       "url": "https://integrallis.com/",
       "logo": {
         "@type": "ImageObject",
@@ -54,7 +54,8 @@
       },
       "sameAs": [
         "https://github.com/integrallis",
-        "https://medium.com/@bsbodden_68805"
+        "https://medium.com/@bsbodden_68805",
+        "https://www.youtube.com/@integrallis-ai"
       ],
       "@context": "https://schema.org",
       "mainEntityOfPage": {
@@ -121,7 +122,15 @@
     <header class="site-header"><div class="site-shell header-inner">
         <a class="brand" href="index.html" aria-label="Integrallis home"><img src="assets/images/logo-full-dark-151.webp" srcset="assets/images/logo-full-dark-151.webp 1x, assets/images/logo-full-dark-302.webp 2x" alt="Integrallis" width="151" height="27"></a>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-button><span></span><span></span><span class="sr-only">Open navigation</span></button>
-        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-menu><a href="research.html">Research</a><a href="java-ai.html">Java AI</a><a href="products.html">Products</a><a href="writing.html">Writing</a><a href="open-source.html" aria-current="page">Open source</a><a class="nav-action" href="mailto:info@integrallis.com">Contact <span>↗</span></a></nav>
+        <nav class="site-nav" id="site-navigation" aria-label="Primary navigation" data-menu>
+                <a href="java-ai.html">Java AI</a>
+                <a href="agents.html">Agents</a>
+                <a href="dartvault.html">DartVault</a>
+                <a href="research.html">Research</a>
+                <a href="writing.html">Learn</a>
+                <a href="open-source.html" aria-current="page">Open source</a>
+                <a class="nav-action" href="mailto:info@integrallis.com">Contact <span aria-hidden="true">↗</span></a>
+            </nav>
     </div></header>
 
     <main id="main">
@@ -134,7 +143,7 @@
             <div class="section-grid">
                 <p class="section-label"><span>01</span>Projects</p>
                 <div>
-                    <h2 class="content-heading">Libraries, tools, and a corpus.</h2>
+                    <h2 class="content-heading">All projects</h2>
                     <p class="lead">Each one exists because a piece of the research needed it. The four at the top compose into a locally owned AI runtime and are documented in depth on the <a class="plain-link" href="java-ai.html">Java AI page</a>; the rest stand alone.</p>
                 </div>
             </div>
@@ -161,7 +170,7 @@
                         <div class="oss-card-head"><span class="oss-logo oss-logo-mono" aria-hidden="true">Me</span><div class="oss-meta"><span>Java 25</span><span>Agentic memory</span></div></div>
                         <h3>Memory</h3>
                         <p>An open agentic memory layer: working and long-term stores, retrieval orchestration, consolidation, and conflict resolution. Framework-neutral at the core, with Spring AI, LangChain4j, and MCP surfaces.</p>
-                        <div class="oss-links"><span class="oss-nolink">Repository private</span></div>
+                        <div class="oss-links"><a class="plain-link" href="https://github.com/integrallis/memory" target="_blank" rel="noopener">View project ↗</a></div>
                     </article>
                     <article class="oss-card">
                         <div class="oss-card-head"><span class="oss-logo oss-logo-mono" aria-hidden="true">Rc</span><div class="oss-meta"><span>Corpus</span><span>Routing</span></div></div>
@@ -179,7 +188,7 @@
                         <div class="oss-card-head"><span class="oss-logo"><img src="assets/images/projects/langgoap.svg" alt="" width="128" height="128" loading="lazy" decoding="async"></span><div class="oss-meta"><span>Python · LangGraph</span><span>Planning</span></div></div>
                         <h3>LangGOAP</h3>
                         <p>Goal-oriented action planning for agents using deterministic A* search, with optional constraint optimization and automatic replanning when a step fails mid-execution.</p>
-                        <div class="oss-links"><a class="plain-link" href="https://github.com/LangGOAP/LangGOAP" target="_blank" rel="noopener">View project ↗</a></div>
+                        <div class="oss-links"><a class="plain-link" href="https://github.com/LangGOAP/LangGOAP" target="_blank" rel="noopener">View project ↗</a><a class="plain-link" href="https://langgoap.dev" target="_blank" rel="noopener">Documentation ↗</a></div>
                     </article>
                     <article class="oss-card">
                         <div class="oss-card-head"><span class="oss-logo oss-logo-mono" aria-hidden="true">Lt</span><div class="oss-meta"><span>Tooling</span><span>Replay</span></div></div>
@@ -196,9 +205,9 @@
             </div>
         </div></section>
 
-        <section class="contact-strip"><div class="site-shell contact-strip-grid"><div><p class="eyebrow">Build locally</p><h2>Own the runtime. Inspect the stack.</h2></div><a class="button" href="https://github.com/integrallis" target="_blank" rel="noopener">Integrallis on GitHub ↗</a></div></section>
+        <section class="contact-strip"><div class="site-shell contact-strip-grid"><div><p class="eyebrow">Build locally</p><h2>Browse the source on GitHub</h2></div><a class="button" href="https://github.com/integrallis" target="_blank" rel="noopener">Integrallis on GitHub ↗</a></div></section>
     </main>
-    <footer class="site-footer"><div class="site-shell footer-grid"><a class="footer-mark" href="index.html"><img src="assets/images/emblem-dark-47.webp" srcset="assets/images/emblem-dark-47.webp 1x, assets/images/emblem-dark-94.webp 2x" alt="Integrallis home" width="47" height="45"></a><p>Integrallis Software, LLC<br>Scottsdale, Arizona</p><div class="footer-links"><a href="https://github.com/integrallis" target="_blank" rel="noopener">GitHub ↗</a><a href="https://medium.com/@bsbodden_68805" target="_blank" rel="noopener">Medium ↗</a><a href="mailto:info@integrallis.com">Email ↗</a></div><p class="copyright">© <span data-year>2026</span> Integrallis</p></div></footer>
+    <footer class="site-footer"><div class="site-shell footer-grid"><a class="footer-mark" href="index.html"><img src="assets/images/emblem-dark-47.webp" srcset="assets/images/emblem-dark-47.webp 1x, assets/images/emblem-dark-94.webp 2x" alt="Integrallis home" width="47" height="45"></a><p>Integrallis Software, LLC<br>Scottsdale, Arizona</p><div class="footer-links"><a href="products.html">Products</a><a href="https://www.youtube.com/@integrallis-ai" target="_blank" rel="noopener">YouTube ↗</a><a href="https://github.com/integrallis" target="_blank" rel="noopener">GitHub ↗</a><a href="https://medium.com/@bsbodden_68805" target="_blank" rel="noopener">Medium ↗</a><a href="mailto:info@integrallis.com">Email ↗</a></div><p class="copyright">© <span data-year>2026</span> Integrallis</p></div></footer>
     <script src="assets/js/scripts.js"></script>
 </body>
 </html>
